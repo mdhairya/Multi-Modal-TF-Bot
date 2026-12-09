@@ -1,6 +1,6 @@
 import tensorflow as tf
-from models.vit_encoder import ViTEncoder
-from models.text_encoder import TextEncoder
+from vir_encoder import ViTEncoder
+from text_encoder import TextEncoder
 
 class VQAModel(tf.keras.Model):
     def __init__(self, config):
